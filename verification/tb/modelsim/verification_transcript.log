@@ -1,0 +1,453 @@
+# ============================================================ 
+#     RISC-V CPU Core Module-Level Verification 
+#     ModelSim Simulation Environment 
+# ============================================================ 
+#  
+# 0
+# 0
+# 0
+# 
+# --- Running ALU Module Test --- 
+# ** Warning: (vlib-34) Library already exists at "work".
+# 
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# ** Error: (vlog-7) Failed to open design unit file "../../rtl/include/xpl_xparams.v" in read mode.
+# 
+# No such file or directory. (errno = ENOENT)
+# ** Error: D:/work/modelsim/win64/vlog failed.
+# Error in macro ./run_all.do line 36
+# D:/work/modelsim/win64/vlog failed.
+#     while executing
+# "vlog -work work "../../rtl/include/xpl_xparams.v""
+cd "C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/verification/tb/modelsim"
+vlib work
+# ** Warning: (vlib-34) Library already exists at "work".
+# 
+vlog -work work "../../../rtl/include/xpl_xparams.v"
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+vlog -work work "../../../rtl/core/xpl_ex_alu.v"
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(37): Cannot find `include file "xpl_xparams.v" in directories:
+#     D:/work/modelsim/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, D:/work/modelsim/uvm-1.1b/../verilog_src/uvm-1.1b/src
+# -- Compiling module xpl_ex_alu
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(53): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(53): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(53): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(54): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(54): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(54): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(56): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(56): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(56): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(57): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(57): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(57): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(59): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(59): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(59): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(60): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(60): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(60): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(62): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(62): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(62): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(63): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(63): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(63): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(70): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(70): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(70): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(71): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(71): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(71): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(72): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(72): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(72): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(75): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(75): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(75): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(78): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(78): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(78): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(81): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(81): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(81): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(82): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(82): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(82): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(83): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(83): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(83): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(86): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(86): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(86): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(89): (vlog-2163) Macro `xLen is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(89): (vlog-2163) Macro `xLen is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(89): (vlog-2163) Macro `xLen is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(90): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(90): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(90): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(93): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(93): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(93): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(94): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(94): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(94): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(98): (vlog-2163) Macro `xLen is undefined.
+# 
+# D:/work/modelsim/win64/vlog failed.
+vdel -all -lib work
+do run_alu.do
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# ** Error: (vlog-1902) Option "-incdir" is either unknown, requires an argument, or was given with a bad argument.
+# 
+# Use the -help option for complete vlog usage.
+# ** Error: D:/work/modelsim/win64/vlog failed.
+# Error in macro ./run_alu.do line 9
+# D:/work/modelsim/win64/vlog failed.
+#     while executing
+# "vlog -work work -incdir "../../../rtl/include" "../../../rtl/core/xpl_ex_alu.v""
+vdel -all -lib work
+do run_alu.do
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(37): Cannot find `include file "xpl_xparams.v" in directories:
+#     "../../../rtl/include", D:/work/modelsim/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, D:/work/modelsim/uvm-1.1b/../verilog_src/uvm-1.1b/src
+# -- Compiling module xpl_ex_alu
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(53): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(53): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(53): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(54): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(54): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(54): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(56): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(56): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(56): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(57): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(57): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(57): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(59): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(59): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(59): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(60): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(60): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(60): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(62): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(62): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(62): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(63): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(63): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(63): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(70): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(70): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(70): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(71): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(71): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(71): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(72): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(72): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(72): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(75): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(75): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(75): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(78): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(78): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(78): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(81): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(81): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(81): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(82): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(82): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(82): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(83): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(83): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(83): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(86): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(86): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(86): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(89): (vlog-2163) Macro `xLen is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(89): (vlog-2163) Macro `xLen is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(89): (vlog-2163) Macro `xLen is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(90): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(90): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(90): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(93): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(93): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(93): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(94): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(94): Packed dimension must specify a range.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(94): Dynamic net arrays are not allowed.
+# ** Error: ../../../rtl/core/xpl_ex_alu.v(98): (vlog-2163) Macro `xLen is undefined.
+# 
+# ** Error: D:/work/modelsim/win64/vlog failed.
+# Error in macro ./run_alu.do line 9
+# D:/work/modelsim/win64/vlog failed.
+#     while executing
+# "vlog -work work +incdir+"../../../rtl/include" "../../../rtl/core/xpl_ex_alu.v""
+vdel -all -lib work
+vdel -all -lib work
+# ** Error: (vdel-19) Failed to access library 'work' at "work".
+# 
+# No such file or directory. (errno = ENOENT)
+# ** Warning: (vdel-57) Library 'work' is missing or is not a valid ModelSim library.
+# 
+# D:/work/modelsim/win64/vdel failed.
+do run_alu.do
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(37): Cannot find `include file "xpl_xparams.v" in directories:
+#     "C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/include", D:/work/modelsim/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, D:/work/modelsim/uvm-1.1b/../verilog_src/uvm-1.1b/src
+# -- Compiling module xpl_ex_alu
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(53): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(53): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(53): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(54): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(54): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(54): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(56): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(56): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(56): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(57): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(57): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(57): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(59): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(59): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(59): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(60): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(60): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(60): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(62): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(62): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(62): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(63): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(63): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(63): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(70): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(70): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(70): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(71): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(71): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(71): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(72): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(72): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(72): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(75): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(75): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(75): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(78): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(78): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(78): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(81): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(81): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(81): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(82): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(82): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(82): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(83): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(83): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(83): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(86): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(86): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(86): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(89): (vlog-2163) Macro `xLen is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(89): (vlog-2163) Macro `xLen is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(89): (vlog-2163) Macro `xLen is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(90): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(90): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(90): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(93): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(93): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(93): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(94): (vlog-2163) Macro `xWidth is undefined.
+# 
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(94): Packed dimension must specify a range.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(94): Dynamic net arrays are not allowed.
+# ** Error: C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v(98): (vlog-2163) Macro `xLen is undefined.
+# 
+# ** Error: D:/work/modelsim/win64/vlog failed.
+# Error in macro ./run_alu.do line 9
+# D:/work/modelsim/win64/vlog failed.
+#     while executing
+# "vlog -work work +incdir+"C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/include" "C:/Users/Administrator..."
+vdel -all -lib work
+do run_alu.do
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module xpl_ex_alu
+# 
+# Top level modules:
+# 	xpl_ex_alu
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# ** Error: tb_alu_modelsim.v(10): Cannot find `include file "../../rtl/include/xpl_xparams.v" in directories:
+#     D:/work/modelsim/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, D:/work/modelsim/uvm-1.1b/../verilog_src/uvm-1.1b/src
+# -- Compiling module tb_alu_modelsim
+# ** Error: D:/work/modelsim/win64/vlog failed.
+# Error in macro ./run_alu.do line 15
+# D:/work/modelsim/win64/vlog failed.
+#     while executing
+# "vlog -work work "tb_alu_modelsim.v""
+vdel -all -lib work
+do run_alu.do
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module xpl_ex_alu
+# 
+# Top level modules:
+# 	xpl_ex_alu
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module tb_alu_modelsim
+# 
+# Top level modules:
+# 	tb_alu_modelsim
+# vsim -voptargs=\"+acc\" work.tb_alu_modelsim 
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# Loading work.tb_alu_modelsim(fast)
+# Loading work.xpl_ex_alu(fast)
+# ============================================================
+#     ALU Module Verification TestBench (ModelSim)
+# ============================================================
+# 
+# 
+# --- ADD Operations ---
+# [11000] PASS: ADD: 0x1000 + 0x2000
+# [12000] PASS: ADD: 0 + 0
+# [13000] PASS: ADD: 0xFFFFFFFF + 1 (overflow)
+# [14000] PASS: ADD: 0x7FFFFFFF + 1
+# [15000] PASS: ADD: Random values
+# [16000] PASS: ADD: max positive + max positive
+# 
+# --- SUB Operations ---
+# [17000] PASS: SUB: 0x3000 - 0x1000
+# [18000] PASS: SUB: 1 - 2 (underflow)
+# [19000] PASS: SUB: same value
+# [20000] PASS: SUB: 0 - 1
+# 
+# --- XOR Operations ---
+# [21000] PASS: XOR: Pattern test
+# [22000] PASS: XOR: value ^ 0
+# [23000] PASS: XOR: value ^ 0xFFFFFFFF (NOT)
+# [24000] PASS: XOR: same value
+# 
+# --- OR Operations ---
+# [25000] PASS: OR: Complementary patterns
+# [26000] PASS: OR: value | 0
+# [27000] PASS: OR: value | 0xFFFFFFFF
+# 
+# --- AND Operations ---
+# [28000] PASS: AND: Mask operation
+# [29000] PASS: AND: value & 0
+# [30000] PASS: AND: value & 0xFFFFFFFF
+# 
+# --- SLL Operations ---
+# [31000] PASS: SLL: 1 << 4
+# [32000] PASS: SLL: value << 0
+# [33000] PASS: SLL: 1 << 31
+# [34000] PASS: SLL: 0xFFFF << 16
+# 
+# --- SRL Operations ---
+# [35000] PASS: SRL: 0x80000000 >> 4
+# [36000] PASS: SRL: 0xFFFFFFFF >> 31
+# [37000] PASS: SRL: value >> 0
+# 
+# --- SRA Operations ---
+# [38000] PASS: A: 0x80000000 >> 4 (sign extend)
+# [39000] PASS: SRA: 0x70000000 >> 4
+# [40000] PASS: SRA: 0x80000000 >> 31
+# 
+# --- SLT/SLTU Operations ---
+# [41000] PASS: SLT: 5 < 10
+# [42000] PASS: SLT: -1 < 1 (signed)
+# [43000] PASS:  < -1 (signed) - should be false
+# [44000] PASS: SLTU: 5 < 10
+# [45000] PASS: 0xFFFFFFFF < 1 - should be false
+# 
+# ============================================================
+#     ALU Verification Summary
+# ============================================================
+# 
+#   Operation    |  Pass  |  Fail
+#   -------------|--------|------
+#   ADD          |     6  |     0
+#   SUB          |     4  |     0
+#   XOR          |     4  |     0
+#   OR           |     3  |     0
+#   AND          |     3  |     0
+#   SLL          |     4  |     0
+#   SRL          |     3  |     0
+#   SRA          |     3  |     0
+#   SLT/SLTU     |     5  |     0
+#   -------------|--------|------
+#   TOTAL        |    35  |     0
+# ============================================================
+# 
+#   STATUS: ALL TESTS PASSED
+# ============================================================
+# ** Note: $finish    : tb_alu_modelsim.v(391)
+#    Time: 245 ns  Iteration: 0  Instance: /tb_alu_modelsim

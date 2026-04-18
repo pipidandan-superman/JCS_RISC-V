@@ -1,0 +1,36 @@
+///////////////////////////////////////////////////////////////////////////////
+//
+// Copyright 2022 IoT Chip&System Lab, UESTC 
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+//
+///////////////////////////////////////////////////////////////////////////////
+
+///////////////////////////////////////////////////////////////////////////////
+//        __    _           __                 _  __       __          
+//       / /   (_)___ ___  / /_  ___  _____   | |/ /____  / /___  _____
+//      / /   / / __ `__ \/ __ \/ _ \/ ___/   |   // __ \/ / __ \/ ___/
+//     / /___/ / / / / / / /_/ /  __/ /      /   |/ /_/ / / /_/ / /    
+//    /_____/_/_/ /_/ /_/_.___/\___/_/      /_/|_/ .___/_/\____/_/     
+//                                              /_/                    
+///////////////////////////////////////////////////////////////////////////////
+
+  Revise
+/ When       / Who     / What
+/ 2022.7.1    qyl       First release. RV32I without bypass, without BPU, without MulDiv, without CSR.
+/ 2022.7.2    qyl       Add Cycle and instret CSR
+/ 2022.7.4    qyl       Fix ALU bug which cause the result of slt/sltu is wrong
+/ 2022.7.4    qyl       Run Coremark: 0.41
+/ 2022.7.8    qyl       Improve the RAMs and LSU, add BJP and writeback bypass, Coremark: 0.6
+/ 2022.7.11   qyl       iverlog and golden file test support.
+

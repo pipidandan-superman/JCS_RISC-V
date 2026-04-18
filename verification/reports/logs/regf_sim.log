@@ -1,0 +1,124 @@
+Reading D:/work/modelsim/tcl/vsim/pref.tcl 
+
+# 10.1c
+
+# do C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/verification/tb/modelsim/run_regf_auto.do 
+# ** Warning: (vlib-34) Library already exists at "work".
+# 
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module xpl_of_regf
+# 
+# Top level modules:
+# 	xpl_of_regf
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module limber_gnrl_dfflr
+# 
+# Top level modules:
+# 	limber_gnrl_dfflr
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module tb_regf_modelsim
+# 
+# Top level modules:
+# 	tb_regf_modelsim
+# vsim -c work.tb_regf_modelsim 
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.1c Jul 28 2012 
+# //
+# //  Copyright 1991-2012 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading work.tb_regf_modelsim(fast)
+# ============================================================
+#     Register File Module Verification TestBench (ModelSim)
+# ============================================================
+# 
+# 
+# --- x0 (Zero Register) Tests ---
+# [57000] PASS: x0: Write should be ignored
+# [77000] PASS: x0: Always reads zero
+# 
+# --- Basic Read/Write Tests ---
+# [97000] PASS: RW: Write and read x1
+# [117000] PASS: RW: Write and read x31
+# [137000] PASS: RW: Initial write to x5
+# [157000] PASS: RW: Overwrite x5
+# 
+# --- Dual Port Read Tests ---
+# [197000] PASS: Dual: Read x10 on port0
+# [198000] PASS: Dual: Read x20 on port1
+# [217000] PASS: Dual: Same register port0
+# [218000] PASS: Dual: Same register port1
+# 
+# --- Bypass Tests ---
+# [219000] INFO: Bypass test - rd0 = 0xfeedface (expected 0xFEEDFACE if bypass enabled)
+# [227000] FAIL: Bypass: Verify after bypass - Expected 0xfeedface, Got 0x00000000
+# 
+# --- Boundary Value Tests ---
+# [247000] PASS: Boundary: All zeros
+# [267000] PASS: Boundary: All ones
+# [287000] PASS: Boundary: LSB set
+# [307000] PASS: Boundary: MSB set
+# [327000] PASS: Boundary: Alternating 0101
+# [347000] PASS: Boundary: Alternating 1010
+# 
+# --- All Registers Test ---
+# [967000] PASS: x1 = 0x00021084
+# [969000] PASS: x2 = 0x00042108
+# [971000] PASS: x3 = 0x0006318c
+# [973000] PASS: x4 = 0x00084210
+# [975000] PASS: x5 = 0x000a5294
+# [977000] PASS: x6 = 0x000c6318
+# [979000] PASS: x7 = 0x000e739c
+# [981000] PASS: x8 = 0x00108420
+# [983000] PASS: x9 = 0x001294a4
+# [985000] PASS: x10 = 0x0014a528
+# [987000] PASS: x11 = 0x0016b5ac
+# [989000] PASS: x12 = 0x0018c630
+# [991000] PASS: x13 = 0x001ad6b4
+# [993000] PASS: x14 = 0x001ce738
+# [995000] PASS: x15 = 0x001ef7bc
+# [997000] PASS: x16 = 0x00210840
+# [999000] PASS: x17 = 0x002318c4
+# [1001000] PASS: x18 = 0x00252948
+# [1003000] PASS: x19 = 0x002739cc
+# [1005000] PASS: x20 = 0x00294a50
+# [1007000] PASS: x21 = 0x002b5ad4
+# [1009000] PASS: x22 = 0x002d6b58
+# [1011000] PASS: x23 = 0x002f7bdc
+# [1013000] PASS: x24 = 0x00318c60
+# [1015000] PASS: x25 = 0x00339ce4
+# [1017000] PASS: x26 = 0x0035ad68
+# [1019000] PASS: x27 = 0x0037bdec
+# [1021000] PASS: x28 = 0x0039ce70
+# [1023000] PASS: x29 = 0x003bdef4
+# [1025000] PASS: x30 = 0x003def78
+# [1027000] PASS: x31 = 0x003ffffc
+# 
+# --- Reset Behavior Test ---
+# [1106000] INFO: After reset - x1 = 0x00000000, x2 = 0x00000000
+# 
+# ============================================================
+#     Register File Verification Summary
+# ============================================================
+# 
+#   Category     |  Pass  |  Fail
+#   -------------|--------|------
+#   x0 Tests     |     2  |     0
+#   Read/Write   |     4  |     0
+#   Dual Port    |     4  |     0
+#   Bypass       |     0  |     1
+#   Boundary     |     6  |     0
+#   -------------|--------|------
+#   TOTAL        |    47  |     1
+# ============================================================
+# 
+#   STATUS: SOME TESTS FAILED
+# ============================================================
+# ** Note: $finish    : tb_regf_modelsim.v(322)
+#    Time: 1306 ns  Iteration: 0  Instance: /tb_regf_modelsim

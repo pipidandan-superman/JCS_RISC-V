@@ -1,0 +1,151 @@
+Reading D:/work/modelsim/tcl/vsim/pref.tcl 
+
+# 10.1c
+
+# do C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/verification/tb/modelsim/run_dec_auto.do 
+# ** Warning: (vlib-34) Library already exists at "work".
+# 
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module xpl_id_dec
+# 
+# Top level modules:
+# 	xpl_id_dec
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module tb_dec_modelsim
+# 
+# Top level modules:
+# 	tb_dec_modelsim
+# vsim -c work.tb_dec_modelsim 
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.1c Jul 28 2012 
+# //
+# //  Copyright 1991-2012 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading work.tb_dec_modelsim(fast)
+# ============================================================
+#     Decoder Module Verification TestBench (ModelSim)
+# ============================================================
+# 
+# 
+# --- R-Type Instructions ---
+# [PASS] ADD x1, x2, x3 - rd=1 rs1=2 rs2=3
+# [PASS] ADD: alu_req
+# [PASS] ADD: add_req
+# [PASS] ADD: sub_req
+# [PASS] SUB: sub_req
+# [PASS] AND: and_req
+# [PASS] OR: or_req
+# [PASS] XOR: xor_req
+# [PASS] SLL: sll_req
+# [PASS] SRL: srl_req
+# [PASS] SRL: sra_req
+# [PASS] SRA: srl_req
+# [PASS] SRA: sra_req
+# [PASS] SLT: slt_req
+# [PASS] SLT: sltu_req
+# [PASS] SLTU: slt_req
+# [PASS] SLTU: sltu_req
+# 
+# --- I-Type Instructions ---
+# [PASS] ADDI x1, x2, 100 - rd=1 rs1=2 rs2=0
+# [PASS] ADDI: alu_req
+# [PASS] ADDI: imm_req
+# [PASS] ADDI: immediate - Imm=0x00000064
+# [PASS] ADDI: negative imm - Imm=0xffffffff
+# [PASS] SLTI: slt_req
+# [PASS] SLTIU: sltu_req
+# [PASS] XORI: xor_req
+# [PASS] XORI: immediate - Imm=0x000000ff
+# [PASS] ORI: or_req
+# [PASS] ANDI: and_req
+# [PASS] SLLI: sll_req
+# [PASS] SLLI: shift amount - Imm=0x00000005
+# [PASS] SRLI: srl_req
+# [PASS] SRAI: sra_req
+# 
+# --- Load Instructions ---
+# [PASS] LB x1, 100(x2) - rd=1 rs1=2 rs2=0
+# [PASS] LB: lsu_req
+# [PASS] LB: lb_req
+# [PASS] LB: lu_req
+# [PASS] LBU: lb_req
+# [PASS] LBU: lu_req
+# [PASS] LH: lh_req
+# [PASS] LH: lu_req
+# [PASS] LHU: lh_req
+# [PASS] LHU: lu_req
+# [PASS] LW: lw_req
+# [PASS] LW: offset - Imm=0x000003e8
+# 
+# --- Store Instructions ---
+# [PASS] SB x1, 100(x2) - rd=0 rs1=2 rs2=1
+# [PASS] SB: lsu_req
+# [PASS] SB: sb_req
+# [PASS] SH: sh_req
+# [PASS] SW: sw_req
+# 
+# --- Branch Instructions ---
+# [PASS] BEQ x1, x2, 100 - rd=0 rs1=1 rs2=2
+# [PASS] BEQ: bjp_req
+# [PASS] BEQ: beq_req
+# [PASS] BNE: bne_req
+# [PASS] BLT: blt_req
+# [PASS] BGE: bge_req
+# [PASS] BLTU: blt_req
+# [PASS] BGEU: bge_req
+# 
+# --- Jump Instructions ---
+# [PASS] JAL: bjp_req
+# [PASS] JAL x1 - rd=1 rs1=0 rs2=0
+# [PASS] JALR: bjp_req
+# [PASS] JALR x1, x2, 100 - rd=1 rs1=2 rs2=0
+# 
+# --- LUI / AUIPC Instructions ---
+# [PASS] LUI: alu_req
+# [PASS] LUI x1 - rd=1 rs1=0 rs2=0
+# [PASS] LUI: immediate - Imm=0x12345000
+# [PASS] AUIPC: auipc_req
+# [PASS] AUIPC: immediate - Imm=0xabcde000
+# 
+# --- CSR Instructions ---
+# [PASS] CSRRW: csr_req
+# [PASS] CSRRW: csrrw_req
+# [PASS] CSRRS: csr_req
+# [PASS] CSRRC: csrrc_req
+# 
+# --- Valid Signal Test ---
+# [PASS] Invalid: rd_wen should be 0
+# [PASS] Valid: rd_wen should be 1
+# 
+# --- PC Pass-through Test ---
+# [PASS] PC pass-through
+# 
+# ============================================================
+#     Decoder Verification Summary
+# ============================================================
+# 
+#   Category     |  Pass  |  Fail
+#   -------------|--------|------
+#   R-Type       |    20  |     0
+#   I-Type       |    15  |     0
+#   Load         |    12  |     0
+#   Store        |     5  |     0
+#   Branch       |     8  |     0
+#   Jump         |     4  |     0
+#   LUI/AUIPC    |     4  |     0
+#   CSR          |     4  |     0
+#   -------------|--------|------
+#   TOTAL        |    73  |     0
+# ============================================================
+# 
+#   STATUS: ALL TESTS PASSED
+# ============================================================
+# ** Note: $finish    : tb_dec_modelsim.v(613)
+#    Time: 244 ns  Iteration: 0  Instance: /tb_dec_modelsim

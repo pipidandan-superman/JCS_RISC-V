@@ -1,0 +1,125 @@
+
+generated/rv32ui-p-fence_i:     file format elf32-littleriscv
+
+
+Disassembly of section .text.init:
+
+00000000 <_start>:
+   0:	00000d13          	li	s10,0
+   4:	00000d93          	li	s11,0
+   8:	13800513          	li	a0,312
+   c:	10000597          	auipc	a1,0x10000
+  10:	ff458593          	addi	a1,a1,-12 # 10000000 <_data>
+  14:	10000617          	auipc	a2,0x10000
+  18:	07460613          	addi	a2,a2,116 # 10000088 <_edata>
+  1c:	00c5fc63          	bgeu	a1,a2,34 <_start+0x34>
+  20:	00052283          	lw	t0,0(a0)
+  24:	0055a023          	sw	t0,0(a1)
+  28:	00450513          	addi	a0,a0,4
+  2c:	00458593          	addi	a1,a1,4
+  30:	fec5e6e3          	bltu	a1,a2,1c <_start+0x1c>
+  34:	06f00693          	li	a3,111
+  38:	10000517          	auipc	a0,0x10000
+  3c:	fc851503          	lh	a0,-56(a0) # 10000000 <_data>
+  40:	10000597          	auipc	a1,0x10000
+  44:	fc259583          	lh	a1,-62(a1) # 10000002 <_data+0x2>
+  48:	00000013          	nop
+  4c:	00000013          	nop
+  50:	00000013          	nop
+  54:	00000013          	nop
+  58:	00000013          	nop
+  5c:	00000013          	nop
+  60:	00000013          	nop
+  64:	00000013          	nop
+  68:	00000013          	nop
+  6c:	00000013          	nop
+  70:	00000013          	nop
+  74:	00000013          	nop
+  78:	00000013          	nop
+  7c:	00000013          	nop
+  80:	00000297          	auipc	t0,0x0
+  84:	00a29a23          	sh	a0,20(t0) # 94 <_start+0x94>
+  88:	00000297          	auipc	t0,0x0
+  8c:	00b29723          	sh	a1,14(t0) # 96 <_start+0x96>
+  90:	0000100f          	fence.i
+  94:	0de68693          	addi	a3,a3,222
+
+00000098 <test_2>:
+  98:	00000013          	nop
+  9c:	1bc00e93          	li	t4,444
+  a0:	00200193          	li	gp,2
+  a4:	07d69a63          	bne	a3,t4,118 <fail>
+  a8:	06400713          	li	a4,100
+  ac:	fff70713          	addi	a4,a4,-1
+  b0:	fe071ee3          	bnez	a4,ac <test_2+0x14>
+  b4:	00000297          	auipc	t0,0x0
+  b8:	04a29623          	sh	a0,76(t0) # 100 <test_2+0x68>
+  bc:	00000297          	auipc	t0,0x0
+  c0:	04b29323          	sh	a1,70(t0) # 102 <test_2+0x6a>
+  c4:	0000100f          	fence.i
+  c8:	00000013          	nop
+  cc:	00000013          	nop
+  d0:	00000013          	nop
+  d4:	00000013          	nop
+  d8:	00000013          	nop
+  dc:	00000013          	nop
+  e0:	00000013          	nop
+  e4:	00000013          	nop
+  e8:	00000013          	nop
+  ec:	00000013          	nop
+  f0:	00000013          	nop
+  f4:	00000013          	nop
+  f8:	00000013          	nop
+  fc:	00000013          	nop
+ 100:	22b68693          	addi	a3,a3,555
+
+00000104 <test_3>:
+ 104:	00000013          	nop
+ 108:	30900e93          	li	t4,777
+ 10c:	00300193          	li	gp,3
+ 110:	01d69463          	bne	a3,t4,118 <fail>
+ 114:	00301863          	bne	zero,gp,124 <pass>
+
+00000118 <fail>:
+ 118:	00100d13          	li	s10,1
+ 11c:	00000d93          	li	s11,0
+
+00000120 <loop_fail>:
+ 120:	0000006f          	j	120 <loop_fail>
+
+00000124 <pass>:
+ 124:	00100d13          	li	s10,1
+ 128:	00100d93          	li	s11,1
+
+0000012c <loop_pass>:
+ 12c:	0000006f          	j	12c <loop_pass>
+	...
+
+Disassembly of section .data:
+
+10000000 <begin_signature>:
+10000000:	14d68693          	addi	a3,a3,333
+	...
+
+Disassembly of section .tohost:
+
+10000040 <tohost>:
+	...
+
+10000080 <fromhost>:
+	...
+
+Disassembly of section .riscv.attributes:
+
+00000000 <.riscv.attributes>:
+   0:	1941                	addi	s2,s2,-16
+   2:	0000                	unimp
+   4:	7200                	flw	fs0,32(a2)
+   6:	7369                	lui	t1,0xffffa
+   8:	01007663          	bgeu	zero,a6,14 <_start+0x14>
+   c:	0000000f          	fence	unknown,unknown
+  10:	7205                	lui	tp,0xfffe1
+  12:	3376                	fld	ft6,376(sp)
+  14:	6932                	flw	fs2,12(sp)
+  16:	7032                	flw	ft0,44(sp)
+  18:	0030                	addi	a2,sp,8

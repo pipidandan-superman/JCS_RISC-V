@@ -1,0 +1,95 @@
+Reading D:/work/modelsim/tcl/vsim/pref.tcl 
+
+# 10.1c
+
+# do C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/verification/tb/modelsim/run_bpu_auto.do 
+# ** Warning: (vlib-34) Library already exists at "work".
+# 
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module xpl_if_bpu
+# 
+# Top level modules:
+# 	xpl_if_bpu
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module tb_bpu_modelsim
+# 
+# Top level modules:
+# 	tb_bpu_modelsim
+# vsim -c work.tb_bpu_modelsim 
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.1c Jul 28 2012 
+# //
+# //  Copyright 1991-2012 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading work.tb_bpu_modelsim(fast)
+# ============================================================
+#     BPU Module Verification TestBench (ModelSim)
+# ============================================================
+# 
+# 
+# --- JAL Instructions (Always Taken) ---
+# [PASS] JAL: taken should be 1
+# [PASS] JAL: target = PC + offset - Target=0x00001100
+# [PASS] JAL backward: taken=1
+# 
+# --- B-type Branch Instructions ---
+# [PASS] Branch backward: taken=1
+# [PASS] Branch backward: target - Target=0x00001f00
+# [PASS] Branch forward: taken=0
+# 
+# --- JALR Instructions ---
+# [PASS] JALR: taken=0
+# 
+# --- Stall Test ---
+# [PASS] JAL during stall: taken=1
+# 
+# --- Flush Test ---
+# [INFO] Flush active - checking prediction behavior
+# 
+# --- Consecutive Branch Test ---
+# [PASS] First branch: taken=1
+# [FAIL] e branch: taken=0 (too_many_bjp) - Expected 0, Got 1
+# [PASS] Branch after flush: taken=1
+# 
+# --- Target Calculation Test ---
+# [PASS] Target: PC=0x0000, offset=0x10 - Target=0x00000010
+# [PASS] et: PC=0x10000000, offset=0x1000 - Target=0x10001000
+# [PASS] arget: PC=0x80000000, offset=0x4 - Target=0x80000004
+# 
+# --- Reset Test ---
+# [PASS] Before reset: taken=1
+# [PASS] fter reset: too_many_bjp cleared
+# 
+# --- Mixed Branch/Jump Test ---
+# [PASS] JAL large offset: taken=1
+# [PASS] JAL large offset target - Target=0x00108000
+# [PASS] Branch zero offset: taken=0
+# 
+# ============================================================
+#     BPU Verification Summary
+# ============================================================
+# 
+#   Category          |  Pass  |  Fail
+#   ------------------|--------|------
+#   JAL               |     5  |     0
+#   Branch Backward   |     3  |     1
+#   Branch Forward    |     2  |     0
+#   JALR              |     1  |     0
+#   Flush             |     1  |     0
+#   Stall             |     0  |     0
+#   Target Calc       |     6  |     0
+#   ------------------|--------|------
+#   TOTAL             |    18  |     1
+# ============================================================
+# 
+#   STATUS: SOME TESTS FAILED
+# ============================================================
+# ** Note: $finish    : tb_bpu_modelsim.v(398)
+#    Time: 436 ns  Iteration: 0  Instance: /tb_bpu_modelsim

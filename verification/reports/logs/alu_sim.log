@@ -1,0 +1,110 @@
+Reading D:/work/modelsim/tcl/vsim/pref.tcl 
+
+# 10.1c
+
+# do C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/verification/tb/modelsim/run_alu_auto.do 
+# ** Warning: (vlib-34) Library already exists at "work".
+# 
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module xpl_ex_alu
+# 
+# Top level modules:
+# 	xpl_ex_alu
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module tb_alu_modelsim
+# 
+# Top level modules:
+# 	tb_alu_modelsim
+# vsim -c work.tb_alu_modelsim 
+# //  ModelSim SE-64 10.1c Jul 28 2012 
+# //
+# //  Copyright 1991-2012 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading work.tb_alu_modelsim(fast)
+# ============================================================
+#     ALU Module Verification TestBench (ModelSim)
+# ============================================================
+# 
+# 
+# --- ADD Operations ---
+# [11000] PASS: ADD: 0x1000 + 0x2000
+# [12000] PASS: ADD: 0 + 0
+# [13000] PASS: ADD: 0xFFFFFFFF + 1 (overflow)
+# [14000] PASS: ADD: 0x7FFFFFFF + 1
+# [15000] PASS: ADD: Random values
+# [16000] PASS: ADD: max positive + max positive
+# 
+# --- SUB Operations ---
+# [17000] PASS: SUB: 0x3000 - 0x1000
+# [18000] PASS: SUB: 1 - 2 (underflow)
+# [19000] PASS: SUB: same value
+# [20000] PASS: SUB: 0 - 1
+# 
+# --- XOR Operations ---
+# [21000] PASS: XOR: Pattern test
+# [22000] PASS: XOR: value ^ 0
+# [23000] PASS: XOR: value ^ 0xFFFFFFFF (NOT)
+# [24000] PASS: XOR: same value
+# 
+# --- OR Operations ---
+# [25000] PASS: OR: Complementary patterns
+# [26000] PASS: OR: value | 0
+# [27000] PASS: OR: value | 0xFFFFFFFF
+# 
+# --- AND Operations ---
+# [28000] PASS: AND: Mask operation
+# [29000] PASS: AND: value & 0
+# [30000] PASS: AND: value & 0xFFFFFFFF
+# 
+# --- SLL Operations ---
+# [31000] PASS: SLL: 1 << 4
+# [32000] PASS: SLL: value << 0
+# [33000] PASS: SLL: 1 << 31
+# [34000] PASS: SLL: 0xFFFF << 16
+# 
+# --- SRL Operations ---
+# [35000] PASS: SRL: 0x80000000 >> 4
+# [36000] PASS: SRL: 0xFFFFFFFF >> 31
+# [37000] PASS: SRL: value >> 0
+# 
+# --- SRA Operations ---
+# [38000] PASS: A: 0x80000000 >> 4 (sign extend)
+# [39000] PASS: SRA: 0x70000000 >> 4
+# [40000] PASS: SRA: 0x80000000 >> 31
+# 
+# --- SLT/SLTU Operations ---
+# [41000] PASS: SLT: 5 < 10
+# [42000] PASS: SLT: -1 < 1 (signed)
+# [43000] PASS:  < -1 (signed) - should be false
+# [44000] PASS: SLTU: 5 < 10
+# [45000] PASS: 0xFFFFFFFF < 1 - should be false
+# 
+# ============================================================
+#     ALU Verification Summary
+# ============================================================
+# 
+#   Operation    |  Pass  |  Fail
+#   -------------|--------|------
+#   ADD          |     6  |     0
+#   SUB          |     4  |     0
+#   XOR          |     4  |     0
+#   OR           |     3  |     0
+#   AND          |     3  |     0
+#   SLL          |     4  |     0
+#   SRL          |     3  |     0
+#   SRA          |     3  |     0
+#   SLT/SLTU     |     5  |     0
+#   -------------|--------|------
+#   TOTAL        |    35  |     0
+# ============================================================
+# 
+#   STATUS: ALL TESTS PASSED
+# ============================================================
+# ** Note: $finish    : tb_alu_modelsim.v(391)
+#    Time: 245 ns  Iteration: 0  Instance: /tb_alu_modelsim

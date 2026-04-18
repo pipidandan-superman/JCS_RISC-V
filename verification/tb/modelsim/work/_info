@@ -1,0 +1,190 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Administrator\Desktop\RISC_V_design\2026-CPU-contest-main\2026-CPU-contest-main\verification\tb\modelsim
+T_opt
+V>n>G7U>S7UnU1<M_SoT4G2
+04 15 4 work tb_alu_modelsim fast 0
+=1-8c322356c052-69db5d84-171-62ac
+o-quiet -auto_acc_if_foreign -work work +acc
+n@_opt
+Z1 OL;O;10.1c;51
+Z2 dC:\Users\Administrator\Desktop\RISC_V_design\2026-CPU-contest-main\2026-CPU-contest-main\verification\tb\modelsim
+T_opt1
+V1haDN=akPWfSZ@23Ae1<D2
+04 15 4 work tb_bpu_modelsim fast 0
+=1-8c322356c052-69db750d-3a6-65c8
+Z3 o-quiet -auto_acc_if_foreign -work work
+n@_opt1
+R1
+T_opt2
+VoSlgoLY;SJmkUU_6SL>ok2
+04 15 4 work tb_dec_modelsim fast 0
+=1-8c322356c052-69db750c-25b-bf8
+R3
+n@_opt2
+R1
+R2
+vlimber_gnrl_dfflr
+Idh7?1ngc2EhEX?X<^zYG12
+VTLC1>e[6A5cJB?D5ok5RD3
+R2
+Z4 w1773970425
+8C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/general/limber_gnrl_dfflr.v
+FC:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/general/limber_gnrl_dfflr.v
+L0 34
+Z5 OL;L;10.1c;51
+r1
+31
+Z6 o-work work -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+!s100 N9RiG2I?m=:=6>ZBSAg;40
+!s90 -work|work|C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/general/limber_gnrl_dfflr.v|
+!s108 1775990027.124000
+!s107 C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/general/limber_gnrl_dfflr.v|
+!i10b 1
+!s85 0
+vtb_alu_modelsim
+InASjiaLXGKI3M9kGfBDe]3
+VmgADFQk1onD058BSA15Hg1
+R2
+w1775983943
+8tb_alu_modelsim.v
+Ftb_alu_modelsim.v
+L0 12
+R5
+r1
+31
+R6
+!s100 n4KIOEo08PMO_9]iKHzhN3
+!s90 -work|work|tb_alu_modelsim.v|
+!s108 1775990025.824000
+!s107 xpl_xparams.v|tb_alu_modelsim.v|
+!i10b 1
+!s85 0
+vtb_bpu_modelsim
+ImkcY`Gi`]7gBK>KUE2Sja2
+VZ5bNFNO0=<CzI@R:gmJRU1
+R2
+w1775983984
+8tb_bpu_modelsim.v
+Ftb_bpu_modelsim.v
+L0 12
+R5
+r1
+31
+R6
+!s100 8j=JVkP4OQ8J7_=_YQi^X2
+!s90 -work|work|tb_bpu_modelsim.v|
+!i10b 1
+!s85 0
+!s108 1775990029.794000
+!s107 xpl_xparams.v|tb_bpu_modelsim.v|
+vtb_dec_modelsim
+I>P>Bkf>KMN4i`Rm<:WMK;1
+V2ANK?o`;RAD9F@2V;648=0
+R2
+w1775990016
+8tb_dec_modelsim.v
+Ftb_dec_modelsim.v
+L0 12
+R5
+r1
+31
+R6
+!s100 5bedeR=B?L5dLLGQMA?2<2
+!s108 1775990028.464000
+!s107 xpl_xparams.v|tb_dec_modelsim.v|
+!s90 -work|work|tb_dec_modelsim.v|
+!i10b 1
+!s85 0
+vtb_regf_modelsim
+I=j=2kkK<g>bd=bk^mCHUl3
+VK>8<j@1c64:8[AR4o3?P]1
+R2
+w1775989952
+8tb_regf_modelsim.v
+Ftb_regf_modelsim.v
+L0 12
+R5
+r1
+31
+R6
+!s90 -work|work|tb_regf_modelsim.v|
+!s100 2_YKcSjML@TgCJWhK@Q8P0
+!s108 1775990027.149000
+!s107 xpl_xparams.v|tb_regf_modelsim.v|
+!i10b 1
+!s85 0
+vxpl_ex_alu
+IS]@[g18<9g=eT]LSh@zJ62
+VkE>EQMWJA`ZGHM7>SZiZO3
+R2
+R4
+8C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v
+FC:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v
+L0 38
+R5
+r1
+31
+R6
+!s100 L^E^;[MJa:0`EbTF@zG?N3
+!s90 -work|work|C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v|
+!s108 1775990025.801000
+!s107 xpl_xparams.v|C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v|
+!i10b 1
+!s85 0
+vxpl_id_dec
+IRAfAomJ^7FSc[=ejKZ_Gl1
+Vh]YJbdzRaSO12JecNdb<C2
+R2
+R4
+8C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_id_dec.v
+FC:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_id_dec.v
+L0 38
+R5
+r1
+31
+R6
+!s100 I9@G9zChl4oLPid>QECOW1
+!s90 -work|work|C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_id_dec.v|
+!s108 1775990028.437000
+!s107 xpl_xparams.v|C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_id_dec.v|
+!i10b 1
+!s85 0
+vxpl_if_bpu
+I3g5TN@j^f>TaBEP5FBBbE1
+Vll84AGGIO@c:kE_RGOod10
+R2
+R4
+8C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_if_bpu.v
+FC:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_if_bpu.v
+L0 48
+R5
+r1
+31
+R6
+!s100 2O_LNV^8`RPAZ^dkbQ32H0
+!s90 -work|work|C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_if_bpu.v|
+!s108 1775990029.772000
+!s107 xpl_xparams.v|C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_if_bpu.v|
+!i10b 1
+!s85 0
+vxpl_of_regf
+IIlN;0fH@=g<ViFHL;F08M3
+V2B:6zOeD[P40D?VLBg79m3
+R2
+R4
+8C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_of_regf.v
+FC:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_of_regf.v
+L0 38
+R5
+r1
+31
+R6
+!s100 =H;aRHD1<oGc?c1ge9g]W1
+!s90 -work|work|C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_of_regf.v|
+!s108 1775990027.101000
+!s107 xpl_xparams.v|C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_of_regf.v|
+!i10b 1
+!s85 0

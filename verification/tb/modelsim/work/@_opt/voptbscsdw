@@ -1,0 +1,48 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Administrator\Desktop\RISC_V_design\2026-CPU-contest-main\2026-CPU-contest-main\verification\tb\modelsim
+T_opt
+V>n>G7U>S7UnU1<M_SoT4G2
+04 15 4 work tb_alu_modelsim fast 0
+=1-8c322356c052-69db5d84-171-62ac
+o-quiet -auto_acc_if_foreign -work work +acc
+n@_opt
+OL;O;10.1c;51
+vtb_alu_modelsim
+InASjiaLXGKI3M9kGfBDe]3
+VmgADFQk1onD058BSA15Hg1
+Z1 dC:\Users\Administrator\Desktop\RISC_V_design\2026-CPU-contest-main\2026-CPU-contest-main\verification\tb\modelsim
+w1775983943
+8tb_alu_modelsim.v
+Ftb_alu_modelsim.v
+L0 12
+Z2 OL;L;10.1c;51
+r1
+31
+Z3 o-work work -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+!i10b 1
+!s100 n4KIOEo08PMO_9]iKHzhN3
+!s85 0
+!s108 1775984004.175000
+!s107 xpl_xparams.v|tb_alu_modelsim.v|
+!s90 -reportprogress|300|-work|work|tb_alu_modelsim.v|
+vxpl_ex_alu
+IS]@[g18<9g=eT]LSh@zJ62
+VkE>EQMWJA`ZGHM7>SZiZO3
+R1
+w1773970425
+8C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v
+FC:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v
+L0 38
+R2
+r1
+31
+R3
+!s100 L^E^;[MJa:0`EbTF@zG?N3
+!s108 1775984004.141000
+!s107 xpl_xparams.v|C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v|
+!s90 -reportprogress|300|-work|work|C:/Users/Administrator/Desktop/RISC_V_design/2026-CPU-contest-main/2026-CPU-contest-main/rtl/core/xpl_ex_alu.v|
+!i10b 1
+!s85 0
